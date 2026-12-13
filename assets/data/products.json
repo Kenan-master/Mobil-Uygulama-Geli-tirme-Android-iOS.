@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "title": "Foldsack No. 1 Sırt Çantası",
+    "category": "Çanta",
+    "price": 109.95,
+    "description": "15 inç dizüstü bilgisayarlara uygun, günlük kullanım için dayanıklı sırt çantası.",
+    "image": "https://fakestoreapi.com/img/81fPKd-2AYL._AC_SL1500_t.png"
+  },
+  {
+    "id": 2,
+    "title": "Slim Fit Premium Tişört",
+    "category": "Giyim",
+    "price": 22.3,
+    "description": "Pamuklu, rahat kesim ve yumuşak dokulu erkek tişörtü.",
+    "image": "https://fakestoreapi.com/img/71-3HjGNDUL._AC_SY879._SX._UX._SY._UY_t.png"
+  },
+  {
+    "id": 3,
+    "title": "Pamuklu Erkek Ceket",
+    "category": "Giyim",
+    "price": 55.99,
+    "description": "Hem günlük hem de açık hava kullanımı için uygun, hafif ve şık ceket.",
+    "image": "https://fakestoreapi.com/img/71li-ujtlUL._AC_UX679_t.png"
+  },
+  {
+    "id": 4,
+    "title": "Casual Slim Fit Gömlek",
+    "category": "Giyim",
+    "price": 15.99,
+    "description": "Dar kesim, rahat kullanımlı günlük erkek gömleği.",
+    "image": "https://fakestoreapi.com/img/71YXzeOuslL._AC_UY879_t.png"
+  },
+  {
+    "id": 5,
+    "title": "Gümüş Zincir Bileklik",
+    "category": "Takı",
+    "price": 695.0,
+    "description": "Ejderha figürlü, altın ve gümüş detaylı zarif zincir bileklik.",
+    "image": "https://fakestoreapi.com/img/71pWzhdJNwL._AC_UL640_QL65_ML3_t.png"
+  },
+  {
+    "id": 6,
+    "title": "Altın Kaplama Küçük Yüzük",
+    "category": "Takı",
+    "price": 168.0,
+    "description": "Klasik tasarımlı, her kıyafete yakışan altın kaplama yüzük.",
+    "image": "https://fakestoreapi.com/img/61sbMiUnoGL._AC_UL640_QL65_ML3_t.png"
+  }
+]

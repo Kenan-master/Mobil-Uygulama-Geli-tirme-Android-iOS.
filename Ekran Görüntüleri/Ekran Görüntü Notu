@@ -1,0 +1,19 @@
+----------
+Bu proje, Flutter ile geliştirilmiş basit bir mobil ürün katalog uygulamasıdır.
+Uygulama açıldığında "Keşfet" ana sayfası karşılar. 
+Bu sayfada arama kutusu, üstte bir banner ve altında iki sütunlu GridView ile listelenen ürün kartları bulunur. 
+Arama kutusuna yazılan kelimeye göre ürünler anında filtrelenir.
+
+----------
+Bir ürün kartına dokunulduğunda Navigator ile ürün detay sayfası açılır. 
+Seçilen ürün Route Arguments ile bu sayfaya taşınır; sayfada ürünün görseli, adı, kategorisi, fiyatı ve açıklaması yer alır. 
+"Sepete Ekle" butonuyla ürün sepete eklenir ve sağ üstteki sepet ikonunda ürün sayısı görünür.
+
+-----------
+Sepet sayfasında eklenen ürünler listelenir, istenmeyen ürün çıkarılabilir ve toplam tutar anlık olarak hesaplanır. 
+Sepet boşsa "Sepetiniz boş" mesajı gösterilir. 
+Checkout butonuna basıldığında sipariş onayı verilir ve sepet temizlenir.
+
+------------
+Ürün verileri assets/data/products.json dosyasından okunur ve Product model sınıfına dönüştürülür.
+Projede ekstra paket kullanılmamıştır.
